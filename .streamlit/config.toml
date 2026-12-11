@@ -1,0 +1,8 @@
+# Motyw ParkSpot (jasny, kontrast tekstu > 4.5:1). Dziala dla app.py i app_v2.py.
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F6F8FA"
+secondaryBackgroundColor = "#E8EEF3"
+textColor = "#0F172A"
+font = "sans serif"

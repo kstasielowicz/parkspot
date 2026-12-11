@@ -1,0 +1,10 @@
+# baza danych - kazdy tworzy swoja przez: python seed.py
+parkspot.db
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
